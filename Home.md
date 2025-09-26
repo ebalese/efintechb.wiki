@@ -20,11 +20,12 @@ $ curl "https://74efa0071e27.ngrok-free.app/Log/auth/statistics?deviceType=iOS"
 {"deviceType":"iOS","count":1}
 `
 
-'AzureAD+ErwinBalestriniEnriq@DESKTOP-RJPU9RA MINGW64 ~/sourceCode/efintechb (main)
+`AzureAD+ErwinBalestriniEnriq@DESKTOP-RJPU9RA MINGW64 ~/sourceCode/efintechb (main)
 $ curl -X POST "https://74efa0071e27.ngrok-free.app/Log/auth" \
   -H "Content-Type: application/json" \
   -d '{"userKey":"user456","deviceType":"Android"}'
-{"statusCode":200,"message":"success"}'
+{"statusCode":200,"message":"success"}
+`
 
 `AzureAD+ErwinBalestriniEnriq@DESKTOP-RJPU9RA MINGW64 ~/sourceCode/efintechb (main)
 $ curl "https://74efa0071e27.ngrok-free.app/Log/auth/statistics?deviceType=Android"
