@@ -6,6 +6,8 @@ Used the OCI (Open Container Initiative) image format standard to handle better 
 
 https://hub.docker.com/repositories/balese
 
+Used ngrok for certificate handling and external connections as the solution is running on a personal Kubernetes cluster for this task
+
 ## Test Results
 
 `AzureAD+ErwinBalestriniEnriq@DESKTOP-RJPU9RA MINGW64 ~/sourceCode/efintechb (main)
@@ -50,6 +52,8 @@ done
 {"statusCode":200,"message":"success"}{"statusCode":200,"message":"success"}{"statusCode":200,"message":"success"}{"statusCode":200,"message":"success"}{"statusCode":200,"message":"success"}`
 
 ## Deployments
+
+Created two namespaces (lbsite-tst, lbsite-prd) that should be placed in different Kubernetes clusters
 
 <img width="1216" height="645" alt="image" src="https://github.com/user-attachments/assets/98fe7089-355e-468c-9d2d-39e86072e4a6" />
 
