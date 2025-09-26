@@ -56,7 +56,17 @@ done
 
 ## TST Environment Configuration
 
-Application and database running in Kubernetes, there is no high availability
+Any approved PR for TST:
+
+      image: balese/device-registration-api@sha256:50098f5df7ae5515d2003f8002db92cd49c28aa5cc978994dace1659dc252f76
+      imagePullPolicy: Always 
+      name: deviceregapi
+
+      image:balese/statistics-api@sha256:6792a1a2798f45145389e1d045894ca8ebad054650220e1e3f6cdd845b0302fe
+      imagePullPolicy: Always
+      name: statisticsapi
+
+Application and database running in Kubernetes, there is no high availability enabled
 
 <img width="702" height="94" alt="image" src="https://github.com/user-attachments/assets/47fc0927-94aa-4f3a-b0ac-3b59aa619853" />
 
@@ -67,11 +77,21 @@ Application and database running in Kubernetes, there is no high availability
 
 ## PRD Environment Configuration
 
-Application and database running in Kubernetes, with high availability
+Application and database running in Kubernetes, with high availability HA
 
 <img width="702" height="170" alt="image" src="https://github.com/user-attachments/assets/17896863-392e-4499-aa51-5139e8117877" />
 
 ### ArgoCD GitOps deployment
+
+Only releases for PRD: 
+
+      image: balese/device-registration-api:v0.1.4
+      imagePullPolicy: Always
+      name: deviceregapi
+
+      image: balese/statistics-api:v0.1.4
+      imagePullPolicy: Always
+      name: statisticsapi
 
 <img width="1442" height="1196" alt="image" src="https://github.com/user-attachments/assets/2795252f-4101-4c18-b63a-ebb79be767c4" />
 
