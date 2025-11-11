@@ -6,7 +6,7 @@ Used the OCI (Open Container Initiative) image format standard to handle better 
 
 https://hub.docker.com/repositories/balese
 
-Used ngrok for certificate handling and external connections as the solution is running on a personal Kubernetes cluster for this task
+Used ngrok for certificate handling and external connections as the solution is running on a personal Kubernetes cluster before moving to Azure
 
 ## Test Results
 
